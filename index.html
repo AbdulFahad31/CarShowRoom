@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoHub - Premium Car Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🏎️ AutoHub</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to AutoHub</h1>
+            <p>Your Destination for Premium Vehicles</p>
+            <button class="btn btn-primary">Browse Inventory</button>
+        </div>
+    </section>
+
+    <!-- Featured Cars Section -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <h2>Featured Vehicles</h2>
+            <div class="cars-grid">
+                <div class="car-card">
+                    <div class="car-image">🚗</div>
+                    <h3>Tesla Model S</h3>
+                    <p class="car-year">2024</p>
+                    <p class="car-desc">Luxury Electric Sedan</p>
+                    <p class="car-price">$89,990</p>
+                    <button class="btn btn-secondary">View Details</button>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">🏎️</div>
+                    <h3>BMW M440i</h3>
+                    <p class="car-year">2024</p>
+                    <p class="car-desc">Sporty Performance Car</p>
+                    <p class="car-price">$72,500</p>
+                    <button class="btn btn-secondary">View Details</button>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">🚙</div>
+                    <h3>Mercedes-Benz GLC</h3>
+                    <p class="car-year">2023</p>
+                    <p class="car-desc">Premium SUV</p>
+                    <p class="car-price">$65,000</p>
+                    <button class="btn btn-secondary">View Details</button>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">🚕</div>
+                    <h3>Audi A4</h3>
+                    <p class="car-year">2024</p>
+                    <p class="car-desc">Executive Sedan</p>
+                    <p class="car-price">$58,900</p>
+                    <button class="btn btn-secondary">View Details</button>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">🚗</div>
+                    <h3>Honda Accord</h3>
+                    <p class="car-year">2024</p>
+                    <p class="car-desc">Reliable Family Sedan</p>
+                    <p class="car-price">$42,500</p>
+                    <button class="btn btn-secondary">View Details</button>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">🏎️</div>
+                    <h3>Porsche 911</h3>
+                    <p class="car-year">2024</p>
+                    <p class="car-desc">Ultimate Sports Car</p>
+                    <p class="car-price">$115,000</p>
+                    <button class="btn btn-secondary">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Section -->
+    <section id="inventory" class="inventory">
+        <div class="container">
+            <h2>Complete Inventory</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterCars('all')">All</button>
+                <button class="filter-btn" onclick="filterCars('sedan')">Sedans</button>
+                <button class="filter-btn" onclick="filterCars('suv')">SUVs</button>
+                <button class="filter-btn" onclick="filterCars('sports')">Sports</button>
+            </div>
+            <table class="inventory-table">
+                <thead>
+                    <tr>
+                        <th>Car Model</th>
+                        <th>Year</th>
+                        <th>Type</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="car-row sedan">
+                        <td>Toyota Camry</td>
+                        <td>2023</td>
+                        <td>Sedan</td>
+                        <td>$35,000</td>
+                        <td><button class="btn btn-small">Inquire</button></td>
+                    </tr>
+                    <tr class="car-row sedan">
+                        <td>Honda Accord</td>
+                        <td>2024</td>
+                        <td>Sedan</td>
+                        <td>$42,500</td>
+                        <td><button class="btn btn-small">Inquire</button></td>
+                    </tr>
+                    <tr class="car-row suv">
+                        <td>Ford Explorer</td>
+                        <td>2024</td>
+                        <td>SUV</td>
+                        <td>$55,000</td>
+                        <td><button class="btn btn-small">Inquire</button></td>
+                    </tr>
+                    <tr class="car-row suv">
+                        <td>Mercedes-Benz GLC</td>
+                        <td>2023</td>
+                        <td>SUV</td>
+                        <td>$65,000</td>
+                        <td><button class="btn btn-small">Inquire</button></td>
+                    </tr>
+                    <tr class="car-row sports">
+                        <td>BMW M440i</td>
+                        <td>2024</td>
+                        <td>Sports</td>
+                        <td>$72,500</td>
+                        <td><button class="btn btn-small">Inquire</button></td>
+                    </tr>
+                    <tr class="car-row sports">
+                        <td>Porsche 911</td>
+                        <td>2024</td>
+                        <td>Sports</td>
+                        <td>$115,000</td>
+                        <td><button class="btn btn-small">Inquire</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <h2>Why Choose AutoHub?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">✅</div>
+                    <h3>Certified Vehicles</h3>
+                    <p>All our cars are thoroughly inspected and certified</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive pricing with flexible financing options</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Full Service</h3>
+                    <p>Complete after-sales service and maintenance support</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Free Delivery</h3>
+                    <p>Free delivery to your location within 50 miles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Location</h3>
+                        <p>123 Auto Street, Car City, CC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@autohub.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕒 Hours</h3>
+                        <p>Mon-Sat: 9:00 AM - 6:00 PM<br>Sun: 12:00 PM - 5:00 PM</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AutoHub. All rights reserved. | Premium Car Showroom</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
